@@ -8,12 +8,13 @@
     <meta name="MobileOptimized" content="320">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="author" content="Yuming Fu">
-    <meta name="description" content="Astrophysicist, Large Astronomical Surveys, AGN &amp; Galaxy Evolution, Astronomical Data Science">
+    
+    <meta name="description" content="Yuming Fu is an astrophysicist at Leiden Observatory studying quasars, black hole growth and the environments of active galactic nuclei.">
 
     <meta property="og:url" content="https://yumingfu.space/series/agn-sciences-with-euclid/">
 	<meta property="og:site_name" content="Yuming Fu | 傅煜铭">
 	<meta property="og:title" content="AGN Sciences With Euclid">
-	<meta property="og:description" content="Astrophysicist, Large Astronomical Surveys, AGN &amp; Galaxy Evolution, Astronomical Data Science">
+	<meta property="og:description" content="Yuming Fu is an astrophysicist at Leiden Observatory studying quasars, black hole growth and the environments of active galactic nuclei.">
 	<meta property="og:locale" content="en_US">
 	<meta property="og:type" content="website">
 
@@ -42,11 +43,8 @@
     >
 
     
-      <link rel="stylesheet" href="https://yumingfu.space/js/vendors/katex/katex.min.css">
     
 
-    
-      <link rel="stylesheet" href="https://yumingfu.space/css/vendors/highlight/github-gist.css">
     
 </head>
 
@@ -86,6 +84,13 @@
           
           
             <li class="nav-item">
+              <a class="nav-link" href="https://yumingfu.space/data/">Data</a>
+            </li>
+          
+        
+          
+          
+            <li class="nav-item">
               <a class="nav-link" href="https://yumingfu.space/software/">Software</a>
             </li>
           
@@ -93,21 +98,7 @@
           
           
             <li class="nav-item">
-              <a class="nav-link" href="https://yumingfu.space/observation/">Observation</a>
-            </li>
-          
-        
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="https://yumingfu.space/outreach/">Outreach</a>
-            </li>
-          
-        
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="https://yumingfu.space/books/">Books</a>
+              <a class="nav-link" href="https://yumingfu.space/tech/">Tech</a>
             </li>
           
         
@@ -127,7 +118,13 @@
               <div class="dropdown-menu dropdown-menu-right" aria-labelledby="menu-more">
                 
                   
-                  <a class="dropdown-item" href="https://yumingfu.space/tech/">Tech</a>
+                  <a class="dropdown-item" href="https://yumingfu.space/observation/">Observation</a>
+                
+                  
+                  <a class="dropdown-item" href="https://yumingfu.space/outreach/">Outreach</a>
+                
+                  
+                  <a class="dropdown-item" href="https://yumingfu.space/books/">Books</a>
                 
                   
                   <a class="dropdown-item" href="https://yumingfu.space/philology/">語文-Philology</a>
@@ -144,78 +141,24 @@
       
 
 
-
-
-  <div id="page-header" class="carousel slide carousel-fade inner-site-header" data-ride="carousel" data-interval="12000" data-pause="hover" aria-hidden="true">
-    <div class="carousel-inner">
-      
-        
-        
-        
-        
-          
-          
-          
-        
-        <div class="carousel-item active">
-          <div class="view" style="--header-position: center 25%; --header-position-mobile: center 20%; background-image: url('https://yumingfu.space/img/header-slides/aIMG_7892_PS3_freeze-1.jpg');">
-            <div class="mask inner-header-mask"></div>
-          </div>
-        </div>
-      
-        
-        
-        
-        
-          
-          
-          
-        
-        <div class="carousel-item">
-          <div class="view" style="--header-position: center 32%; --header-position-mobile: center 12%; background-image: url('https://yumingfu.space/img/header-slides/bIMG_4613cp-1.jpg');">
-            <div class="mask inner-header-mask"></div>
-          </div>
-        </div>
-      
-        
-        
-        
-        
-          
-          
-          
-        
-        <div class="carousel-item">
-          <div class="view" style="--header-position: center 59%; --header-position-mobile: center 59%; background-image: url('https://yumingfu.space/img/header-slides/c2020-1.jpg');">
-            <div class="mask inner-header-mask"></div>
-          </div>
-        </div>
-      
-        
-        
-        
-        
-          
-          
-          
-        
-        <div class="carousel-item">
-          <div class="view" style="--header-position: center 44%; --header-position-mobile: center 25%; background-image: url('https://yumingfu.space/img/header-slides/dIMG_3964.jpg');">
-            <div class="mask inner-header-mask"></div>
-          </div>
-        </div>
-      
+  
+  
+  
+  <div id="page-header" class="inner-site-header" aria-hidden="true">
+    <div class="view" style="--header-position: center 32%; --header-position-mobile: center 12%; background-image: url('https://yumingfu.space/img/header-slides/bIMG_4613cp-1.jpg');">
+      <div class="mask inner-header-mask"></div>
     </div>
   </div>
-
 
   
     
 
     
-  <main class="taxonomy-main">
-    <div class="container">
-      <header class="page-title-row"><div class="post-heading">
+  
+
+<main class="taxonomy-main">
+  <div class="container">
+    <header class="page-title-row"><div class="post-heading">
   <h1>
     
       AGN Sciences With Euclid
@@ -223,24 +166,29 @@
   </h1>
 </div>
 <span>2 posts</span></header>
-      
-      <div class="taxonomy-list">
-        <li class="post-item">
+    
+    <div class="post-filter" hidden>
+      <input type="search" aria-label="Filter posts by title, category or tag" placeholder="Search by title, category or tag" aria-controls="post-list">
+      <span role="status"></span>
+    </div>
+    <ul class="taxonomy-list" id="post-list">
+      <li class="post-item" data-keywords="Research Progress Quasar Euclid Spectroscopy">
     
     <span class="meta"><time datetime='2026-07-23T00:00:00Z'>Jul 23, 2026</time></span>
     
     <a href="https://yumingfu.space/research/euclid-q1-quasars/"><span>Euclid Q1 spectroscopy of bright quasars</span></a>
 </li>
-<li class="post-item">
+<li class="post-item" data-keywords="Research Progress Quasar Euclid Spectroscopy Machine Learning Redshift Slitless Spectroscopy">
     
     <span class="meta"><time datetime='2026-06-23T00:00:00Z'>Jun 23, 2026</time></span>
     
     <a href="https://yumingfu.space/research/aims-z/"><span>AIMS-z: astrophysics-informed machine learning for spectroscopic redshifts of quasars</span></a>
 </li>
 
-      </div>
-    </div>
-  </main>
+    </ul>
+  </div>
+</main>
+
 
     
     <footer class="site-footer">
@@ -255,7 +203,7 @@
         <a href="https://scholar.google.com/citations?user=aQpNpIsAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar"><i class="fas fa-graduation-cap" aria-hidden="true"></i></a>
         <a href="https://www.linkedin.com/in/yuming-fu/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
         <a href="https://www.researchgate.net/profile/Yuming-Fu" target="_blank" rel="noopener noreferrer" aria-label="ResearchGate"><i class="fab fa-researchgate" aria-hidden="true"></i></a>
-        
+        <a href="mailto:yfu@strw.leidenuniv.nl" aria-label="Email"><i class="far fa-envelope" aria-hidden="true"></i></a>
         
       </div>
     </div>
@@ -272,27 +220,8 @@
 <script defer src="https://yumingfu.space/js/new-astronomer.js"></script>
 
 
-  <script defer src="https://yumingfu.space/js/vendors/highlight.pack.js"></script>
-  <script>
-    document.addEventListener("DOMContentLoaded", function () {
-      if (!window.hljs) return;
-      document.querySelectorAll("pre code").forEach(function (code) {
-        if (!code.closest(".highlight") && !code.classList.contains("nohighlight") && !code.classList.contains("language-nohighlight")) {
-          window.hljs.highlightElement(code);
-        }
-      });
-    });
-  </script>
 
 
-
-  <script defer src="https://yumingfu.space/js/vendors/katex/katex.min.js"></script>
-  <script defer src="https://yumingfu.space/js/vendors/katex/contrib/auto-render.min.js"></script>
-  <script>
-    document.addEventListener("DOMContentLoaded", function () {
-      if (window.renderMathInElement) window.renderMathInElement(document.body);
-    });
-  </script>
 
 
   </body>

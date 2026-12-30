@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="MobileOptimized" content="320">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="author" content="Yuming Fu">
+    
+    <meta name="description" content="Many optical quasar surveys avoid the Galactic plane. Dust reddens background quasars and the density of foreground stars makes them difficult to identify. I …">
+
+    <meta property="og:url" content="https://yumingfu.space/research/quasar-census/">
+	<meta property="og:site_name" content="Yuming Fu | 傅煜铭">
+	<meta property="og:title" content="From the Galactic plane to an all-sky quasar census">
+	<meta property="og:description" content="Many optical quasar surveys avoid the Galactic plane. Dust reddens background quasars and the density of foreground stars makes them difficult to identify. I began my PhD research at Peking University by asking how many quasars we could recover in this part of the sky.">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="research">
+
+
+    <title>
+      
+        From the Galactic plane to an all-sky quasar census | Yuming Fu | 傅煜铭
+      
+    </title>
+
+    <link rel="canonical" href="https://yumingfu.space/research/quasar-census/">
+
+    
+
+    <link href="https://yumingfu.space/css/vendors-extensions/fontawesome/all.min.css" rel="stylesheet">
+    <link href="https://yumingfu.space/css/vendors/bootstrap4/bootstrap.min.css" rel="stylesheet">
+    <link href="https://yumingfu.space/css/vendors-extensions/mdb/mdb.min.css" rel="stylesheet">
+    <link href="https://yumingfu.space/css/vendors/mdb/style.min.css" rel="stylesheet">
+    <link href="https://yumingfu.space/css/main.css" rel="stylesheet">
+    <link href="https://yumingfu.space/css/new-astronomer.css" rel="stylesheet">
+
+    <link rel="shortcut icon"
+      
+        href="https://yumingfu.space/img/black-hole.png"
+      
+    >
+
+    
+    
+      <link rel="stylesheet" href="https://yumingfu.space/js/vendors/katex/katex.min.css">
+    
+
+    
+      <link rel="stylesheet" href="https://yumingfu.space/css/vendors/highlight/github-gist.css">
+    
+</head>
+
+  <body class="site-body kind-page type-index" data-spy="scroll" data-target="#page-scrollspy" data-offset="96">
+    
+      
+<nav class="navbar fixed-top navbar-expand-lg navbar-dark scrolling-navbar site-navbar" aria-label="Primary navigation">
+  <div class="container">
+    <a class="navbar-brand" href="https://yumingfu.space/" aria-label="Yuming Fu home">
+      
+        <img class="navbar-mark" src="https://yumingfu.space/img/black-hole.png" alt="" width="42" height="32">
+      
+      <span>Yuming Fu</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#primaryNavigation" aria-controls="primaryNavigation" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="primaryNavigation">
+      <ul class="navbar-nav ml-auto">
+        
+          
+          
+            <li class="nav-item active">
+              <a class="nav-link" href="https://yumingfu.space/research/">Research<span class="sr-only"> (current)</span></a>
+            </li>
+          
+        
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="https://yumingfu.space/research/publications/">Publications</a>
+            </li>
+          
+        
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="https://yumingfu.space/data/">Data</a>
+            </li>
+          
+        
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="https://yumingfu.space/software/">Software</a>
+            </li>
+          
+        
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="https://yumingfu.space/tech/">Tech</a>
+            </li>
+          
+        
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="https://yumingfu.space/about/">About</a>
+            </li>
+          
+        
+          
+          
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="menu-more" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                More
+              </a>
+              <div class="dropdown-menu dropdown-menu-right" aria-labelledby="menu-more">
+                
+                  
+                  <a class="dropdown-item" href="https://yumingfu.space/observation/">Observation</a>
+                
+                  
+                  <a class="dropdown-item" href="https://yumingfu.space/outreach/">Outreach</a>
+                
+                  
+                  <a class="dropdown-item" href="https://yumingfu.space/books/">Books</a>
+                
+                  
+                  <a class="dropdown-item" href="https://yumingfu.space/philology/">語文-Philology</a>
+                
+              </div>
+            </li>
+          
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+ 
+      
+
+
+  
+  
+  
+  <div id="page-header" class="inner-site-header" aria-hidden="true">
+    <div class="view" style="--header-position: center 25%; --header-position-mobile: center 20%; background-image: url('https://yumingfu.space/img/header-slides/aIMG_7892_PS3_freeze-1.jpg');">
+      <div class="mask inner-header-mask"></div>
+    </div>
+  </div>
+
+  
+    
+
+    
+  <main class="list-main">
+    <div class="container">
+      <article class="academic-page">
+        <header class="page-title-row"><div class="post-heading">
+  <h1>
+    
+      From the Galactic plane to an all-sky quasar census
+    
+  </h1>
+</div>
+</header>
+        <div class="reading-layout">
+          <div class="markdown"><p>Many optical quasar surveys avoid the Galactic plane. Dust reddens background quasars and the density of foreground stars makes them difficult to identify. I began my PhD research at Peking University by asking how many quasars we could recover in this part of the sky.</p>
+<h2 id="finding-quasars-behind-the-milky-way">Finding quasars behind the Milky Way</h2>
+<p>I initiated a survey that used transfer learning to select candidates at low Galactic latitudes. We then obtained optical spectra to identify quasars and measure their redshifts. Our follow-up yielded 204 spectroscopically identified quasars. Zhi-Ying Huo led a subsequent study that identified about 1,300 new quasars in LAMOST DR10.</p>
+<p><a href="https://yumingfu.space/research/finding_gpqs/">Candidate selection</a> · <a href="https://yumingfu.space/research/200-new-quasars-behind-the-galactic-plane/">Spectroscopic follow-up</a> · <a href="https://yumingfu.space/research/lamost-discovers-1300-new-gpqs/">LAMOST study</a></p>
+<h2 id="catnorth-catsouth-and-catglobe">CatNorth, CatSouth and CatGlobe</h2>
+<p>Gaia DR3 provided a starting sample of more than 6.6 million quasar candidates. I led the construction of two complementary catalogues using Gaia astrometry and additional optical and infrared measurements to separate quasars from stars and galaxies.</p>
+<p><img src="https://yumingfu.space/img/postfig/research/catnorth/f1_catnorth_sky_density.jpg" alt="Sky density of CatNorth quasar candidates in Galactic coordinates, showing the survey footprint and the lower density along the Galactic plane."></p>
+<p><em>CatNorth candidate density in Galactic coordinates. <a href="https://doi.org/10.3847/1538-4365/ad2ae6">Fu et al. (2024)</a>.</em></p>
+<p>For CatNorth we used Pan-STARRS1 and CatWISE. We extended the selection to the southern sky with SkyMapper, CatWISE and VISTA data. Merging CatSouth and CatNorth gave us <strong>CatGlobe</strong>, an all-sky sample of nearly 1.9 million quasar candidates with G &lt; 21.</p>
+<p><a href="https://yumingfu.space/research/catnorth-gaiadr3-quasar-candidate-catalog/">CatNorth</a> · <a href="https://doi.org/10.3847/1538-4365/ade999">CatSouth and CatGlobe paper</a> · <a href="https://nadc.china-vo.org/res/r101575/?lang=en">CatGlobe data at NADC</a></p>
+<h2 id="the-gaia-celestial-reference-frame">The Gaia celestial reference frame</h2>
+<p>Quasars are so distant that their apparent motions on the sky are generally negligible. This makes them useful reference points for measuring the motions of stars in the Milky Way.</p>
+<p>Three catalogues from our surveys were used in constructing Gaia CRF4. The identifiers below follow <a href="https://gea.esac.esa.int/archive/documentation/GDR4/Data_processing/chap_cu3ast/sec_cu3ast_proc/ssec_cu3ast_cali_crf4.html">Table 4.6 of the Gaia DR4 documentation</a>.</p>
+<ul>
+<li><strong>CatGlobe (11)</strong> — all-sky quasar candidates, <a href="https://doi.org/10.3847/1538-4365/ade999">Fu et al. (2025)</a></li>
+<li><strong>F21 (20)</strong> — Galactic-plane candidates, <a href="https://doi.org/10.3847/1538-4365/abe85e">Fu et al. (2021)</a></li>
+<li><strong>H25 (21)</strong> — spectroscopically identified Galactic-plane quasars, <a href="https://doi.org/10.3847/1538-4365/adba52">Huo et al. (2025)</a></li>
+</ul>
+<p><a href="https://yumingfu.space/research/">Research overview</a> · <a href="https://yumingfu.space/research/publications/">Publications</a></p>
+</div>
+          
+
+  <aside class="d-none d-xl-block toc-column" aria-label="Table of contents">
+    
+    
+    
+    
+    <div class="toc-nav">
+      <nav id="page-scrollspy">
+  <ul class="nav nav-pills ml-0">
+    <li class="nav-item"><a class="nav-link" href="#finding-quasars-behind-the-milky-way">Finding quasars behind the Milky Way</a></li>
+    <li class="nav-item"><a class="nav-link" href="#catnorth-catsouth-and-catglobe">CatNorth, CatSouth and CatGlobe</a></li>
+    <li class="nav-item"><a class="nav-link" href="#the-gaia-celestial-reference-frame">The Gaia celestial reference frame</a></li>
+  </ul>
+</nav>
+    </div>
+  </aside>
+
+
+        </div>
+      </article>
+      
+    </div>
+  </main>
+
+    
+    <footer class="site-footer">
+  <div class="container">
+    <div class="footer-row">
+      <div>
+        <strong>Yuming Fu</strong>
+        <p>Postdoctoral Researcher, Leiden Observatory</p>
+      </div>
+      <div class="footer-links" aria-label="Profile links">
+        <a href="https://github.com/rudolffu" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+        <a href="https://scholar.google.com/citations?user=aQpNpIsAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar"><i class="fas fa-graduation-cap" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/yuming-fu/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="https://www.researchgate.net/profile/Yuming-Fu" target="_blank" rel="noopener noreferrer" aria-label="ResearchGate"><i class="fab fa-researchgate" aria-hidden="true"></i></a>
+        <a href="mailto:yfu@strw.leidenuniv.nl" aria-label="Email"><i class="far fa-envelope" aria-hidden="true"></i></a>
+        
+      </div>
+    </div>
+    <div class="footer-copyright">
+      <span>2017–2026 © Yuming Fu</span>
+      <span>New Astronomer theme, derived from <a href="https://github.com/orianna-zzo/AllinOne" target="_blank" rel="noopener noreferrer">AllinOne</a></span>
+    </div>
+  </div>
+</footer>
+
+    <script defer src="https://yumingfu.space/js/vendors/jquery/jquery-3.7.1.min.js"></script>
+<script defer src="https://yumingfu.space/js/vendors-extensions/bootstrap4/bootstrap.bundle.min.js"></script>
+<script defer src="https://yumingfu.space/js/vendors/mdb/mdb.min.js"></script>
+<script defer src="https://yumingfu.space/js/new-astronomer.js"></script>
+
+
+
+  <script defer src="https://yumingfu.space/js/vendors/highlight.pack.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (!window.hljs) return;
+      document.querySelectorAll("pre code").forEach(function (code) {
+        if (!code.closest(".highlight") && !code.classList.contains("nohighlight") && !code.classList.contains("language-nohighlight")) {
+          window.hljs.highlightElement(code);
+        }
+      });
+    });
+  </script>
+
+
+
+  <script defer src="https://yumingfu.space/js/vendors/katex/katex.min.js"></script>
+  <script defer src="https://yumingfu.space/js/vendors/katex/contrib/auto-render.min.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (window.renderMathInElement) window.renderMathInElement(document.body);
+    });
+  </script>
+
+
+  </body>
+</html>

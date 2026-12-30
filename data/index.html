@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="MobileOptimized" content="320">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="author" content="Yuming Fu">
+    
+    <meta name="description" content="Quasar candidate catalogues based on Gaia DR3, surveys of quasars behind the Galactic plane, and a bright-quasar catalogue and composite spectrum derived from …">
+
+    <meta property="og:url" content="https://yumingfu.space/data/">
+	<meta property="og:site_name" content="Yuming Fu | 傅煜铭">
+	<meta property="og:title" content="Public data products">
+	<meta property="og:description" content="Quasar candidate catalogues based on Gaia DR3, surveys of quasars behind the Galactic plane, and a bright-quasar catalogue and composite spectrum derived from Euclid Q1 observations.">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:type" content="website">
+
+
+    <title>
+      
+        Public data products | Yuming Fu | 傅煜铭
+      
+    </title>
+
+    <link rel="canonical" href="https://yumingfu.space/data/">
+
+    
+
+    <link href="https://yumingfu.space/css/vendors-extensions/fontawesome/all.min.css" rel="stylesheet">
+    <link href="https://yumingfu.space/css/vendors/bootstrap4/bootstrap.min.css" rel="stylesheet">
+    <link href="https://yumingfu.space/css/vendors-extensions/mdb/mdb.min.css" rel="stylesheet">
+    <link href="https://yumingfu.space/css/vendors/mdb/style.min.css" rel="stylesheet">
+    <link href="https://yumingfu.space/css/main.css" rel="stylesheet">
+    <link href="https://yumingfu.space/css/new-astronomer.css" rel="stylesheet">
+
+    <link rel="shortcut icon"
+      
+        href="https://yumingfu.space/img/black-hole.png"
+      
+    >
+
+    
+    
+      <link rel="stylesheet" href="https://yumingfu.space/js/vendors/katex/katex.min.css">
+    
+
+    
+      <link rel="stylesheet" href="https://yumingfu.space/css/vendors/highlight/github-gist.css">
+    
+</head>
+
+  <body class="site-body kind-section type-index" data-spy="scroll" data-target="#page-scrollspy" data-offset="96">
+    
+      
+<nav class="navbar fixed-top navbar-expand-lg navbar-dark scrolling-navbar site-navbar" aria-label="Primary navigation">
+  <div class="container">
+    <a class="navbar-brand" href="https://yumingfu.space/" aria-label="Yuming Fu home">
+      
+        <img class="navbar-mark" src="https://yumingfu.space/img/black-hole.png" alt="" width="42" height="32">
+      
+      <span>Yuming Fu</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#primaryNavigation" aria-controls="primaryNavigation" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="primaryNavigation">
+      <ul class="navbar-nav ml-auto">
+        
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="https://yumingfu.space/research/">Research</a>
+            </li>
+          
+        
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="https://yumingfu.space/research/publications/">Publications</a>
+            </li>
+          
+        
+          
+          
+            <li class="nav-item active">
+              <a class="nav-link" href="https://yumingfu.space/data/">Data<span class="sr-only"> (current)</span></a>
+            </li>
+          
+        
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="https://yumingfu.space/software/">Software</a>
+            </li>
+          
+        
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="https://yumingfu.space/tech/">Tech</a>
+            </li>
+          
+        
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="https://yumingfu.space/about/">About</a>
+            </li>
+          
+        
+          
+          
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="menu-more" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                More
+              </a>
+              <div class="dropdown-menu dropdown-menu-right" aria-labelledby="menu-more">
+                
+                  
+                  <a class="dropdown-item" href="https://yumingfu.space/observation/">Observation</a>
+                
+                  
+                  <a class="dropdown-item" href="https://yumingfu.space/outreach/">Outreach</a>
+                
+                  
+                  <a class="dropdown-item" href="https://yumingfu.space/books/">Books</a>
+                
+                  
+                  <a class="dropdown-item" href="https://yumingfu.space/philology/">語文-Philology</a>
+                
+              </div>
+            </li>
+          
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+ 
+      
+
+
+  
+  
+  
+    
+  
+  <div id="page-header" class="inner-site-header" aria-hidden="true">
+    <div class="view" style="--header-position: center 59%; --header-position-mobile: center 59%; background-image: url('https://yumingfu.space/img/header-slides/c2020-1.jpg');">
+      <div class="mask inner-header-mask"></div>
+    </div>
+  </div>
+
+  
+    
+
+    
+  <main class="list-main">
+    <div class="container product-page">
+      <header class="page-title-row"><div class="post-heading">
+  <h1>
+    
+      Public data products
+    
+  </h1>
+</div>
+</header>
+      <nav class="product-nav" aria-label="Data collections">
+        <a href="#gaia-catalogues">Gaia-based candidates</a><a href="#galactic-plane">Galactic plane</a><a href="#euclid-q1">Euclid Q1</a>
+      </nav>
+      
+        <section class="product-collection" id="gaia-catalogues">
+          <h2>Gaia-based quasar candidate catalogues</h2>
+          <p>We refined the Gaia DR3 candidate selection with optical and infrared photometry. CatNorth and CatSouth overlap on the sky. Use CatGlobe for a single entry per source.</p>
+          
+            <article id="catglobe" class="product-entry">
+              <div>
+                <h3>CatGlobe</h3>
+                <p><strong>1,889,813 candidates</strong> · All-sky sample with G &lt; 21. We retained the CatNorth entry for sources in both regional catalogues.</p>
+                <a class="product-paper" href="https://doi.org/10.3847/1538-4365/ade999">Fu et al. (2025), Table 4</a>
+              </div>
+              <div class="product-access" role="group" aria-label="CatGlobe data access">
+                
+                  <a href="https://doi.org/10.12149/101575">NADC</a>
+                
+                  <a href="https://content.cld.iop.org/journals/0067-0049/279/2/54/revision1/apjsade999t4_mrt.txt">Journal table · 597 MB</a>
+                
+                <small>NADC · catglobe_qso_cand_aas.fits.gz or the float64 version.</small>
+              </div>
+            </article>
+          
+            <article id="catnorth-and-catsouth" class="product-entry">
+              <div>
+                <h3>CatNorth</h3>
+                <p><strong>1,545,514 candidates</strong> · Pan-STARRS1 and CatWISE2020 photometry.</p>
+                <a class="product-paper" href="https://doi.org/10.3847/1538-4365/ad2ae6">Fu et al. (2024), Table 4</a>
+              </div>
+              <div class="product-access" role="group" aria-label="CatNorth data access">
+                
+                  <a href="https://doi.org/10.12149/101313">NADC</a>
+                
+                  <a href="https://content.cld.iop.org/journals/0067-0049/271/2/54/revision2/apjsad2ae6t4_mrt.txt">Journal table · 652 MB</a>
+                
+                <small>NADC · catnorth_qso_cand.fits</small>
+              </div>
+            </article>
+          
+            <article id="catsouth" class="product-entry">
+              <div>
+                <h3>CatSouth</h3>
+                <p><strong>921,528 candidates</strong> · Southern sky selection using SkyMapper, CatWISE and VISTA.</p>
+                <a class="product-paper" href="https://doi.org/10.3847/1538-4365/ade999">Fu et al. (2025), Table 3</a>
+              </div>
+              <div class="product-access" role="group" aria-label="CatSouth data access">
+                
+                  <a href="https://doi.org/10.12149/101575">NADC</a>
+                
+                  <a href="https://content.cld.iop.org/journals/0067-0049/279/2/54/revision1/apjsade999t3_mrt.txt">Journal table · 498 MB</a>
+                
+                <small>NADC · catsouth_qso_cand_aas.fits.gz</small>
+              </div>
+            </article>
+          
+          
+        </section>
+      
+        <section class="product-collection" id="galactic-plane">
+          <h2>Quasars behind the Galactic plane</h2>
+          <p>These surveys cover low Galactic latitudes (|b| ≤ 20°). Paper I provides targets for follow-up. Papers II and III report spectroscopic identifications.</p>
+          
+            <article id="quasar-candidates" class="product-entry">
+              <div>
+                <h3>GPQ I · Candidate catalogue</h3>
+                <p><strong>160,946 candidates</strong> · Selected in the joint Pan-STARRS1 and AllWISE footprint using transfer learning and Gaia proper motions.</p>
+                <a class="product-paper" href="https://doi.org/10.3847/1538-4365/abe85e">Fu et al. (2021), Table 5</a>
+              </div>
+              <div class="product-access" role="group" aria-label="GPQ I · Candidate catalogue data access">
+                
+                  <a href="https://doi.org/10.12149/101052">NADC</a>
+                
+                  <a href="https://paperdata.china-vo.org/FuYuming/table-05.fits?5izxai64es0">PaperData FITS · 90 MB</a>
+                
+                <small>NADC · table-05.fits · <a href="https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJS/254/6">VizieR</a></small>
+              </div>
+            </article>
+          
+            <article id="spectroscopically-identified-quasars" class="product-entry">
+              <div>
+                <h3>GPQ II · Optical follow-up</h3>
+                <p><strong>204 quasars</strong> · Spectroscopic redshifts and quasar properties. NADC also hosts the reduced spectra.</p>
+                <a class="product-paper" href="https://doi.org/10.3847/1538-4365/ac7f3e">Fu et al. (2022), Tables A1 and A2</a>
+              </div>
+              <div class="product-access" role="group" aria-label="GPQ II · Optical follow-up data access">
+                
+                  <a href="https://doi.org/10.12149/101140">NADC</a>
+                
+                  <a href="https://content.cld.iop.org/journals/0067-0049/261/2/32/revision1/apjsac7f3et3_mrt.txt">Journal A1</a>
+                
+                  <a href="https://content.cld.iop.org/journals/0067-0049/261/2/32/revision1/apjsac7f3et4_mrt.txt">Journal A2</a>
+                
+                <small>A1 contains the main catalogue and A2 the extended measurements.</small>
+              </div>
+            </article>
+          
+            <article id="gpq-lamost" class="product-entry">
+              <div>
+                <h3>GPQ III · LAMOST DR10</h3>
+                <p><strong>1,982 quasars</strong> · Identified in LAMOST DR10 spectra, including 1,338 newly discovered quasars.</p>
+                <a class="product-paper" href="https://doi.org/10.3847/1538-4365/adba52">Huo et al. (2025), Table 2</a>
+              </div>
+              <div class="product-access" role="group" aria-label="GPQ III · LAMOST DR10 data access">
+                
+                  <a href="https://doi.org/10.12149/101489">NADC</a>
+                
+                  <a href="https://content.cld.iop.org/journals/0067-0049/278/1/6/revision2/apjsadba52t2_mrt.txt">Journal table · 1.3 MB</a>
+                
+                <small>NADC · GPQs_LAMOST_DR10.fits.gz</small>
+              </div>
+            </article>
+          
+          <p class="product-more"><a href="https://yumingfu.space/research/quasar-census/#the-gaia-celestial-reference-frame">How our catalogues contributed to Gaia CRF4</a></p>
+        </section>
+      
+        <section class="product-collection" id="euclid-q1">
+          <h2>Quasar spectroscopy with Euclid Q1 data</h2>
+          <p>Download the accepted-manuscript tables directly from this site. The <a href="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/711/A285">CDS archive</a> holds the published versions.</p>
+          
+            <article id="bright-quasar-catalogue" class="product-entry">
+              <div>
+                <h3>Bright-quasar catalogue</h3>
+                <p><strong>3,468 quasars</strong> · Visual classifications and redshifts from NISP slitless spectra, median signal-to-noise ratios and photometry.</p>
+                <a class="product-paper" href="https://doi.org/10.1051/0004-6361/202558490">Euclid Collaboration, Fu et al. (2026), Table B.1</a>
+              </div>
+              <div class="product-access" role="group" aria-label="Bright-quasar catalogue data access">
+                
+                  <a href="https://yumingfu.space/files/data/euclid/q1/euclid_q1_bright_spec_qso_v1.fits" download>FITS</a>
+                
+                  <a href="https://yumingfu.space/files/data/euclid/q1/tableb1.dat" download>Text</a>
+                
+                  <a href="https://yumingfu.space/files/data/euclid/q1/ReadMe" download>ReadMe</a>
+                
+                <small>This site · FITS and fixed-width text</small>
+              </div>
+            </article>
+          
+            <article id="composite-spectrum" class="product-entry">
+              <div>
+                <h3>Composite quasar spectrum</h3>
+                <p><strong>240–1,700 nm</strong> · Rest-frame arithmetic mean, geometric mean and median spectra. Flux densities are in arbitrary units.</p>
+                <a class="product-paper" href="https://doi.org/10.1051/0004-6361/202558490">Euclid Collaboration, Fu et al. (2026), Table 2</a>
+              </div>
+              <div class="product-access" role="group" aria-label="Composite quasar spectrum data access">
+                
+                  <a href="https://yumingfu.space/files/data/euclid/q1/table2.dat" download>Fixed-width text</a>
+                
+                  <a href="https://yumingfu.space/files/data/euclid/q1/ReadMe" download>ReadMe</a>
+                
+                <small>This site · Table 2</small>
+              </div>
+            </article>
+          
+          <p class="product-more"><a href="https://yumingfu.space/research/euclid-q1-quasars/">Sample selection and spectra</a> · <a href="https://vizier.cds.unistra.fr/viz-bin/VizieR-3?-source=J/A%2bA/711/A285/tableb1">Published Table B.1 in VizieR</a></p>
+        </section>
+      
+    </div>
+  </main>
+
+    
+    <footer class="site-footer">
+  <div class="container">
+    <div class="footer-row">
+      <div>
+        <strong>Yuming Fu</strong>
+        <p>Postdoctoral Researcher, Leiden Observatory</p>
+      </div>
+      <div class="footer-links" aria-label="Profile links">
+        <a href="https://github.com/rudolffu" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+        <a href="https://scholar.google.com/citations?user=aQpNpIsAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar"><i class="fas fa-graduation-cap" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/yuming-fu/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="https://www.researchgate.net/profile/Yuming-Fu" target="_blank" rel="noopener noreferrer" aria-label="ResearchGate"><i class="fab fa-researchgate" aria-hidden="true"></i></a>
+        <a href="mailto:yfu@strw.leidenuniv.nl" aria-label="Email"><i class="far fa-envelope" aria-hidden="true"></i></a>
+        
+      </div>
+    </div>
+    <div class="footer-copyright">
+      <span>2017–2026 © Yuming Fu</span>
+      <span>New Astronomer theme, derived from <a href="https://github.com/orianna-zzo/AllinOne" target="_blank" rel="noopener noreferrer">AllinOne</a></span>
+    </div>
+  </div>
+</footer>
+
+    <script defer src="https://yumingfu.space/js/vendors/jquery/jquery-3.7.1.min.js"></script>
+<script defer src="https://yumingfu.space/js/vendors-extensions/bootstrap4/bootstrap.bundle.min.js"></script>
+<script defer src="https://yumingfu.space/js/vendors/mdb/mdb.min.js"></script>
+<script defer src="https://yumingfu.space/js/new-astronomer.js"></script>
+
+
+
+  <script defer src="https://yumingfu.space/js/vendors/highlight.pack.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (!window.hljs) return;
+      document.querySelectorAll("pre code").forEach(function (code) {
+        if (!code.closest(".highlight") && !code.classList.contains("nohighlight") && !code.classList.contains("language-nohighlight")) {
+          window.hljs.highlightElement(code);
+        }
+      });
+    });
+  </script>
+
+
+
+  <script defer src="https://yumingfu.space/js/vendors/katex/katex.min.js"></script>
+  <script defer src="https://yumingfu.space/js/vendors/katex/contrib/auto-render.min.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (window.renderMathInElement) window.renderMathInElement(document.body);
+    });
+  </script>
+
+
+  </body>
+</html>

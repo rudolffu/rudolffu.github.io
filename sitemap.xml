@@ -2,10 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://yumingfu.space/software/</loc>
-    <lastmod>2026-08-27T00:00:00+00:00</lastmod>
+    <loc>https://yumingfu.space/data/</loc>
+    <lastmod>2026-12-27T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://yumingfu.space/</loc>
+    <lastmod>2026-12-27T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://yumingfu.space/software/</loc>
     <lastmod>2026-08-27T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://yumingfu.space/series/agn-sciences-with-euclid/</loc>
@@ -87,9 +90,6 @@
     <lastmod>2024-09-23T14:00:00+02:00</lastmod>
   </url><url>
     <loc>https://yumingfu.space/tags/gaia-dr3/</loc>
-    <lastmod>2024-05-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://yumingfu.space/research/research-interests/</loc>
     <lastmod>2024-05-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://yumingfu.space/research/catnorth-gaiadr3-quasar-candidate-catalog/</loc>
@@ -196,6 +196,12 @@
   </url><url>
     <loc>https://yumingfu.space/philology/</loc>
     <lastmod>2018-09-13T22:31:21+08:00</lastmod>
+  </url><url>
+    <loc>https://yumingfu.space/posts/</loc>
+  </url><url>
+    <loc>https://yumingfu.space/research/environments/</loc>
+  </url><url>
+    <loc>https://yumingfu.space/research/quasar-census/</loc>
   </url><url>
     <loc>https://yumingfu.space/research/publications/</loc>
   </url>

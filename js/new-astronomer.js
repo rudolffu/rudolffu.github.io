@@ -60,18 +60,6 @@
     });
   }
 
-  function installAnchorScrolling() {
-    document.addEventListener("click", function (event) {
-      var link = event.target.closest('a[href*="#"]');
-      if (!link || !link.hash || link.pathname !== window.location.pathname) return;
-      var target = document.getElementById(decodeURIComponent(link.hash.slice(1)));
-      if (!target) return;
-      event.preventDefault();
-      window.history.pushState(null, "", link.hash);
-      target.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
-  }
-
   function installCarouselBehavior() {
     if (!window.jQuery) return;
     var $ = window.jQuery;
@@ -87,9 +75,30 @@
     });
   }
 
+  function installPostFilter() {
+    var filter = document.querySelector(".post-filter");
+    if (!filter) return;
+    var input = filter.querySelector("input");
+    var status = filter.querySelector('[role="status"]');
+    var posts = document.querySelectorAll("#post-list .post-item");
+    function update() {
+      var query = input.value.trim().toLowerCase();
+      var count = 0;
+      posts.forEach(function (post) {
+        var text = post.querySelector("a").textContent + " " + post.dataset.keywords;
+        post.hidden = !text.toLowerCase().includes(query);
+        if (!post.hidden) count++;
+      });
+      status.textContent = query ? (count ? count + " of " + posts.length + " posts" : "No matching posts") : "";
+    }
+    filter.hidden = false;
+    input.addEventListener("input", update);
+    update();
+  }
+
   ready(function () {
+    installPostFilter();
     installCodeButtons();
-    installAnchorScrolling();
     installCarouselBehavior();
   });
 })();

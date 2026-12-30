@@ -56,13 +56,6 @@
 				<description>&lt;p&gt;&lt;a href=&#34;https://www.ivoa.net/documents/TAP/20190927/index.html&#34;&gt;Table Access Protocol (TAP)&lt;/a&gt; is a service protocol for accessing general table data, especially astronomical catalogs. For a detailed introduction to TAP, please refer to the &lt;a href=&#34;https://www.ivoa.net/documents/TAP/20190927/REC-TAP-1.1.html&#34;&gt;IVOA TAP document&lt;/a&gt;.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Research Interests</title>
-				<link>https://yumingfu.space/research/research-interests/</link>
-				<pubDate>Wed, 01 May 2024 00:00:00 +0000</pubDate>
-				<guid>https://yumingfu.space/research/research-interests/</guid>
-				<description>&lt;p&gt;My research lies at the intersection of &lt;strong&gt;AGN and galaxy evolution, observational cosmology, and astronomical data science&lt;/strong&gt;. I use large, heterogeneous datasets from ground- and space-based surveys to study active galaxies, develop reliable methods for astronomical inference, and explore applications to cosmology and rare-object discovery.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>The CatNorth Catalog: Over 1.5 Million Reliable Quasar Candidates from Gaia DR3</title>
 				<link>https://yumingfu.space/research/catnorth-gaiadr3-quasar-candidate-catalog/</link>
 				<pubDate>Wed, 01 May 2024 00:00:00 +0000</pubDate>
@@ -151,14 +144,28 @@
 				<link>https://yumingfu.space/books/useful-books-for-astronomers/</link>
 				<pubDate>Thu, 13 Sep 2018 22:31:21 +0800</pubDate>
 				<guid>https://yumingfu.space/books/useful-books-for-astronomers/</guid>
-				<description>&lt;h3 id=&#34;textbooks-or-lecture-notes&#34;&gt;Textbooks or lecture notes&lt;/h3&gt;&#xA;&lt;h4 id=&#34;astronomy-astrophysics-and-cosmology&#34;&gt;Astronomy, Astrophysics and Cosmology&lt;/h4&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://doi.org/10.1017/CBO9781139167574&#34;&gt;Textbook on spherical astronomy&lt;/a&gt;&lt;/em&gt;, by W. M. Smart, and R. M. Green.  Cambridge University Press, 1977.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;!-- #### Physics --&gt;&#xA;&lt;h3 id=&#34;technical-books-or-manuals&#34;&gt;Technical books or manuals&lt;/h3&gt;&#xA;&lt;h4 id=&#34;astrostatistics-data-mining-machine-learning-and-ai&#34;&gt;(Astro)Statistics, Data Mining, Machine Learning and AI&lt;/h4&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;a href=&#34;https://www.sciencedirect.com/book/9780128021217/introduction-to-statistical-machine-learning&#34;&gt;Introduction to Statistical Machine Learning&lt;/a&gt;&lt;/em&gt;, by Masashi Sugiyama. Elsevier Inc., 2016.&lt;/p&gt;</description>
+				<description>&lt;h3 id=&#34;textbooks-or-lecture-notes&#34;&gt;Textbooks or lecture notes&lt;/h3&gt;&#xA;&lt;h4 id=&#34;astronomy-astrophysics-and-cosmology&#34;&gt;Astronomy, Astrophysics and Cosmology&lt;/h4&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;em&gt;&lt;a href=&#34;https://doi.org/10.1017/CBO9781139167574&#34;&gt;Textbook on spherical astronomy&lt;/a&gt;&lt;/em&gt;, by W. M. Smart, and R. M. Green.  Cambridge University Press, 1977.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;!-- #### Physics --&gt;&#xA;&lt;h3 id=&#34;technical-books-or-manuals&#34;&gt;Technical books or manuals&lt;/h3&gt;&#xA;&lt;h4 id=&#34;astrostatistics-data-mining-machine-learning-and-ai&#34;&gt;(Astro)Statistics, Data Mining, Machine Learning and AI&lt;/h4&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;a href=&#34;https://www.sciencedirect.com/book/9780128021217/introduction-to-statistical-machine-learning&#34;&gt;Introduction to Statistical Machine Learning&lt;/a&gt;&lt;/em&gt;, by Masashi Sugiyama. Elsevier Inc., 2016.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;中文版：&lt;em&gt;&lt;a href=&#34;https://book.douban.com/subject/30165731/&#34;&gt;统计机器学习导论&lt;/a&gt;&lt;/em&gt; ，杉山将（著）；肖竹，谢宁，李柏杨（译），机械工业出版社，2018.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;em&gt;&lt;a href=&#34;https://www.datascienceatthecommandline.com/&#34;&gt;Data Science at the Command Line&lt;/a&gt;&lt;/em&gt;, by Jeroen Janssens. O&amp;rsquo;Reilly Media, Inc., 2014/2021&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;中文版：&lt;em&gt;&lt;a href=&#34;https://www.ituring.com.cn/book/1539&#34;&gt;命令行中的数据科学&lt;/a&gt;&lt;/em&gt;，Jeroen Janssens（著）；王晓伟，刘峰（译），人民邮电出版社，2015.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Black hole growth and AGN environments</title>
+				<link>https://yumingfu.space/research/environments/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://yumingfu.space/research/environments/</guid>
+				<description>&lt;p&gt;How does the environment of a galaxy influence the activity of its central black hole? I study this question on two scales. Radio images show how jets extend into the gas around a galaxy. The clustering of quasars and galaxies lets us infer the masses of their dark matter haloes.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>From the Galactic plane to an all-sky quasar census</title>
+				<link>https://yumingfu.space/research/quasar-census/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://yumingfu.space/research/quasar-census/</guid>
+				<description>&lt;p&gt;Many optical quasar surveys avoid the Galactic plane. Dust reddens background quasars and the density of foreground stars makes them difficult to identify. I began my PhD research at Peking University by asking how many quasars we could recover in this part of the sky.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Publications</title>
 				<link>https://yumingfu.space/research/publications/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://yumingfu.space/research/publications/</guid>
-				<description>&lt;script async src=&#34;https://badge.dimensions.ai/badge.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;&#xA;&lt;p&gt;A list of my publications can be found in this &lt;a href=&#34;https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0002-0759-0504&amp;amp;sort=date+desc&#34;&gt;ADS library&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;h3 id=&#34;selected-papers&#34;&gt;Selected papers:&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Euclid Collaboration: Y. Fu&lt;/strong&gt;, R. Bouwens, K. I. Caputi, D. Vergani, M. Scialpi, et al. &amp;ldquo;Euclid Quick Data Release (Q1). XXXVIII. Euclid spectroscopy of quasars. 1. Identification and redshift determination of 3500 bright quasars&amp;rdquo;. 2026, A&amp;amp;A, 711, A285. &lt;a href=&#34;https://doi.org/10.1051/0004-6361/202558490&#34;&gt;DOI:10.1051/0004-6361/202558490&lt;/a&gt;. &lt;a href=&#34;https://yumingfu.space/files/papers/Fu_2026_Euclid_Q1_aa58490-25.pdf&#34;&gt;&lt;strong&gt;PDF&lt;/strong&gt;&lt;/a&gt;. &lt;span class=&#34;__dimensions_badge_embed__&#34; data-doi=&#34;10.1051/0004-6361/202558490&#34; data-hide-zero-citations=&#34;true&#34; data-style=&#34;small_rectangle&#34;&gt;&lt;/span&gt;&lt;/p&gt;</description>
+				<description>&lt;script async src=&#34;https://badge.dimensions.ai/badge.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://scixplorer.org/search?q=orcid%3A0000-0002-0759-0504&amp;amp;sort=date%20desc&#34;&gt;Full publication list on SciX&lt;/a&gt; · &lt;a href=&#34;https://orcid.org/0000-0002-0759-0504&#34;&gt;ORCID&lt;/a&gt; · &lt;a href=&#34;https://yumingfu.space/files/fuym_cv_pub.pdf&#34;&gt;CV (PDF)&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;selected-papers&#34;&gt;Selected papers&lt;/h2&gt;&#xA;&lt;h3 id=&#34;first-author-papers&#34;&gt;First-author papers&lt;/h3&gt;&#xA;&lt;p&gt;I led the &lt;a href=&#34;https://yumingfu.space/research/euclid-q1-quasars/&#34;&gt;Euclid Q1 quasar study&lt;/a&gt; and the &lt;a href=&#34;https://yumingfu.space/research/quasar-census/&#34;&gt;quasar surveys&lt;/a&gt; that produced CatNorth, CatSouth and CatGlobe.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
