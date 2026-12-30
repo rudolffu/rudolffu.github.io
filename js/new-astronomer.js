@@ -60,19 +60,95 @@
     });
   }
 
-  function installCarouselBehavior() {
-    if (!window.jQuery) return;
-    var $ = window.jQuery;
-    $(".carousel").each(function () {
-      var carousel = this;
-      $(carousel).on("focusin", function () { $(carousel).carousel("pause"); });
-      $(carousel).on("focusout", function () {
-        if ($(carousel).attr("data-interval") !== "false") $(carousel).carousel("cycle");
-      });
-      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        $(carousel).carousel("pause");
+  function installNavigation() {
+    var nav = document.querySelector(".site-navbar");
+    if (!nav) return;
+
+    function update() {
+      nav.classList.toggle("top-nav-collapse", window.scrollY > 50);
+    }
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+  }
+
+  function installTableOfContents() {
+    var toc = document.getElementById("page-scrollspy");
+    if (!toc) return;
+    var entries = Array.from(toc.querySelectorAll("a[href^='#']"), function (link) {
+      return { link: link, heading: document.getElementById(decodeURIComponent(link.hash.slice(1))) };
+    }).filter(function (entry) { return entry.heading; });
+    var active;
+
+    function update() {
+      var root = document.documentElement;
+      // Allow one pixel for rounding when scrolling to a fractional heading position.
+      var offset = parseFloat(getComputedStyle(root).scrollPaddingTop);
+      var current;
+      for (var entry of entries) {
+        if (entry.heading.getBoundingClientRect().top > offset + 1) break;
+        current = entry;
       }
+      // Several anchors can share the same final scroll position on short pages.
+      if (window.scrollY + window.innerHeight >= root.scrollHeight - 1) {
+        current = entries.find(function (entry) {
+          return entry.link.hash === location.hash && entry.heading.getBoundingClientRect().top >= offset - 1;
+        }) || entries[entries.length - 1];
+      }
+      if (current === active) return;
+      active = current;
+      toc.querySelectorAll(".active").forEach(function (link) { link.classList.remove("active"); });
+      if (!current) return;
+      for (var item = current.link.closest("li"); item; item = item.parentElement.closest("li")) {
+        item.querySelector("a").classList.add("active");
+      }
+    }
+
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    window.addEventListener("hashchange", update);
+  }
+
+  window.addEventListener("load", installTableOfContents);
+
+  function installLinkFeedback() {
+    document.addEventListener("pointerdown", function (event) {
+      if (event.button !== 0 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      var link = event.target.closest(".site-navbar .nav-link, .site-navbar .dropdown-item, .pagination .page-link");
+      if (!link) return;
+      var rect = link.getBoundingClientRect();
+      var ripple = document.createElement("span");
+      ripple.className = "link-ripple";
+      ripple.style.left = (event.clientX - rect.left) + "px";
+      ripple.style.top = (event.clientY - rect.top) + "px";
+      link.appendChild(ripple);
+      ripple.animate([
+        { transform: "scale(0)", opacity: 0.4 },
+        { transform: "scale(1)", opacity: 0 }
+      ], 600).onfinish = function () { ripple.remove(); };
     });
+  }
+
+  function installCarouselBehavior() {
+    var header = document.getElementById("site-header");
+    if (!header || header.querySelectorAll(".carousel-item").length < 2) return;
+    var carousel = bootstrap.Carousel.getOrCreateInstance(header, { pause: false });
+    if (header.dataset.bsInterval === "false") return;
+
+    var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    function updatePlayback() {
+      if (reducedMotion.matches || header.matches(":focus-within, :hover")) {
+        carousel.pause();
+      } else {
+        carousel.cycle();
+      }
+    }
+    header.addEventListener("mouseenter", updatePlayback);
+    header.addEventListener("mouseleave", updatePlayback);
+    header.addEventListener("focusin", updatePlayback);
+    header.addEventListener("focusout", updatePlayback);
+    reducedMotion.addEventListener("change", updatePlayback);
+    updatePlayback();
   }
 
   function installPostFilter() {
@@ -97,6 +173,8 @@
   }
 
   ready(function () {
+    installNavigation();
+    installLinkFeedback();
     installPostFilter();
     installCodeButtons();
     installCarouselBehavior();

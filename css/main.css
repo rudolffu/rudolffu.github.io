@@ -694,16 +694,6 @@ Markdown
   Navbar
 
 */
-.navbar.scrolling-navbar {
-  padding-top: 10px;
-  padding-bottom: 10px;
-}
-
-.navbar.scrolling-navbar.top-nav-collapse {
-  padding-top: 10px;
-  padding-bottom: 10px;
-}
-
 .navbar-brand {
   padding-top: 1px;
   padding-bottom: 1px;

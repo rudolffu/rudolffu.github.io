@@ -30,9 +30,7 @@
     
 
     <link href="https://yumingfu.space/css/vendors-extensions/fontawesome/all.min.css" rel="stylesheet">
-    <link href="https://yumingfu.space/css/vendors/bootstrap4/bootstrap.min.css" rel="stylesheet">
-    <link href="https://yumingfu.space/css/vendors-extensions/mdb/mdb.min.css" rel="stylesheet">
-    <link href="https://yumingfu.space/css/vendors/mdb/style.min.css" rel="stylesheet">
+    <link href="https://yumingfu.space/css/vendors/bootstrap5/bootstrap.min.css" rel="stylesheet">
     <link href="https://yumingfu.space/css/main.css" rel="stylesheet">
     <link href="https://yumingfu.space/css/new-astronomer.css" rel="stylesheet">
 
@@ -49,10 +47,10 @@
 	<meta name="generator" content="Hugo 0.170.1">
 </head>
 
-  <body class="site-body kind-home type-page" data-spy="scroll" data-target="#page-scrollspy" data-offset="96">
+  <body class="site-body kind-home type-page">
     
   
-<nav class="navbar fixed-top navbar-expand-lg navbar-dark scrolling-navbar site-navbar" aria-label="Primary navigation">
+<nav class="navbar fixed-top navbar-expand-lg site-navbar" data-bs-theme="dark" aria-label="Primary navigation">
   <div class="container">
     <a class="navbar-brand" href="https://yumingfu.space/" aria-label="Yuming Fu home">
       
@@ -61,12 +59,12 @@
       <span>Yuming Fu</span>
     </a>
 
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#primaryNavigation" aria-controls="primaryNavigation" aria-expanded="false" aria-label="Toggle navigation">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNavigation" aria-controls="primaryNavigation" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
 
     <div class="collapse navbar-collapse" id="primaryNavigation">
-      <ul class="navbar-nav ml-auto">
+      <ul class="navbar-nav ms-auto">
         
           
           
@@ -113,10 +111,10 @@
           
           
             <li class="nav-item dropdown">
-              <a class="nav-link dropdown-toggle" href="#" id="menu-more" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              <a class="nav-link dropdown-toggle" href="#" id="menu-more" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                 More
               </a>
-              <div class="dropdown-menu dropdown-menu-right" aria-labelledby="menu-more">
+              <div class="dropdown-menu dropdown-menu-end" data-bs-theme="light" aria-labelledby="menu-more">
                 
                   
                   <a class="dropdown-item" href="https://yumingfu.space/observation/">Observation</a>
@@ -147,19 +145,19 @@
 
 
 
-  <section id="site-header" class="carousel slide carousel-fade home-site-header" data-ride="carousel" data-interval="8000" data-pause="hover" aria-label="Introduction">
+  <section id="site-header" class="carousel slide carousel-fade home-site-header" data-bs-interval="8000" aria-label="Introduction">
     
-      <ol class="carousel-indicators">
+      <div class="carousel-indicators">
         
-          <li data-target="#site-header" data-slide-to="0" class="active"><span class="sr-only">Slide 1</span></li>
+          <button type="button" data-bs-target="#site-header" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
         
-          <li data-target="#site-header" data-slide-to="1"><span class="sr-only">Slide 2</span></li>
+          <button type="button" data-bs-target="#site-header" data-bs-slide-to="1" aria-label="Slide 2"></button>
         
-          <li data-target="#site-header" data-slide-to="2"><span class="sr-only">Slide 3</span></li>
+          <button type="button" data-bs-target="#site-header" data-bs-slide-to="2" aria-label="Slide 3"></button>
         
-          <li data-target="#site-header" data-slide-to="3"><span class="sr-only">Slide 4</span></li>
+          <button type="button" data-bs-target="#site-header" data-bs-slide-to="3" aria-label="Slide 4"></button>
         
-      </ol>
+      </div>
     
 
     <div class="carousel-inner" role="listbox">
@@ -225,12 +223,12 @@
     <div class="carousel-content home-hero-content">
       <div class="container">
         <div class="row align-items-center justify-content-center mx-0">
-          <div class="col-12 col-md-3 text-center text-md-right home-hero-avatar-column">
+          <div class="col-12 col-md-3 text-center text-md-end home-hero-avatar-column">
             
               <img class="avatar home-hero-avatar" src="https://yumingfu.space/img/profile_ellemen.jpg" alt="Portrait of Yuming Fu" loading="eager" decoding="async">
             
           </div>
-          <div class="col-12 col-md-7 text-center text-md-left home-hero-copy">
+          <div class="col-12 col-md-7 text-center text-md-start home-hero-copy">
             <h1 class="home-hero-title">
               Yuming Fu <span class="home-hero-name-zh">· 傅煜铭</span>
             </h1>
@@ -258,8 +256,8 @@
     </div>
 
     
-      <a class="carousel-control-prev" href="#site-header" role="button" data-slide="prev" aria-label="Previous photograph"><span class="carousel-control-prev-icon" aria-hidden="true"></span></a>
-      <a class="carousel-control-next" href="#site-header" role="button" data-slide="next" aria-label="Next photograph"><span class="carousel-control-next-icon" aria-hidden="true"></span></a>
+      <button type="button" class="carousel-control-prev" data-bs-target="#site-header" data-bs-slide="prev" aria-label="Previous photograph"><span class="carousel-control-prev-icon" aria-hidden="true"></span></button>
+      <button type="button" class="carousel-control-next" data-bs-target="#site-header" data-bs-slide="next" aria-label="Next photograph"><span class="carousel-control-next-icon" aria-hidden="true"></span></button>
     
   </section>
 
@@ -514,9 +512,7 @@
   </div>
 </footer>
 
-    <script defer src="https://yumingfu.space/js/vendors/jquery/jquery-3.7.1.min.js"></script>
-<script defer src="https://yumingfu.space/js/vendors-extensions/bootstrap4/bootstrap.bundle.min.js"></script>
-<script defer src="https://yumingfu.space/js/vendors/mdb/mdb.min.js"></script>
+    <script defer src="https://yumingfu.space/js/vendors/bootstrap5/bootstrap.bundle.min.js"></script>
 <script defer src="https://yumingfu.space/js/new-astronomer.js"></script>
 
 
